@@ -1,6 +1,6 @@
 # ISMVL Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/ISMVL_atlas/**
+**Open the atlas: https://atlas-science.github.io/ISMVL_atlas/**
 
 A map of the people of **ISMVL (the IEEE International Symposium on Multiple-Valued Logic)**,
 the meeting on logic, circuits and computing with more than two values, held every spring since 1971.
@@ -24,7 +24,7 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
 
 The **International Workshop on Post-Binary ULSI Systems (ULSIWS)** has been held every year since 1992
 together with ISMVL, at the same place. It has its own atlas in this repository:
-**https://zebozebo702.github.io/ISMVL_atlas/ulsi/** (data in [`ulsi/data/`](ulsi/data/), page in
+**https://atlas-science.github.io/ISMVL_atlas/ulsi/** (data in [`ulsi/data/`](ulsi/data/), page in
 [`docs/ulsi/`](docs/ulsi/)). Its programmes come from the workshop's own pages (2018-2026 so far; the
 pages of earlier years are no longer online). In the combined atlas of all conferences the ULSIWS galaxy
 lies inside the ISMVL galaxy.
@@ -54,7 +54,7 @@ dblp page. If dblp is wrong (one person split in two, or two people joined), the
 ## One of several conference atlases
 
 This atlas is built with the same tools and the same data format as the other conference atlases
-(for example the [IWLS Authors Atlas](https://github.com/ZeboZebo702/IWLS_ATLAS)). Every build also writes
+(for example the [IWLS Authors Atlas](https://github.com/ATLAS-science/IWLS_ATLAS)). Every build also writes
 [`docs/exchange.json`](docs/exchange.json) in the shared format described in
 [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that a combined atlas can follow one person
 across conferences.

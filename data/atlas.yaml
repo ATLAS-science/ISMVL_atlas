@@ -4,8 +4,8 @@ id: ismvl                      # short id, lower case; ids of papers start with 
 short: ISMVL
 name: International Symposium on Multiple-Valued Logic
 edition_word: symposium        # "workshop" or "symposium" or "conference"
-repo: https://github.com/ZeboZebo702/ISMVL_atlas
-site: https://zebozebo702.github.io/ISMVL_atlas/
+repo: https://github.com/ATLAS-science/ISMVL_atlas
+site: https://atlas-science.github.io/ISMVL_atlas/
 intro: >-
   Every circle is a person who wrote at least one paper at ISMVL (the IEEE International Symposium on
   Multiple-Valued Logic), the meeting on logic and circuits with more than two values, held every
